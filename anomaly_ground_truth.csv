@@ -1,0 +1,9 @@
+start,end,service,team,environment,multiplier
+2026-02-10,2026-02-12,NAT Gateway,Data Platform,prod,12.0
+2026-03-18,2026-03-21,EC2,ML,dev,5.0
+2026-04-27,2026-04-28,Lambda,Checkout,prod,9.0
+2026-05-22,2026-05-26,Data Transfer,Search,prod,4.5
+2026-07-08,2026-07-10,S3,Data Platform,prod,4.0
+2026-08-14,2026-08-17,EKS,Core Platform,staging,4.0
+2026-09-30,2026-10-02,RDS,Checkout,prod,2.2
+2026-10-19,2026-10-23,DynamoDB,Core Platform,prod,5.0
